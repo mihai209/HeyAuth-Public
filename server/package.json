@@ -13,7 +13,8 @@
     "start:build": "node dist/server.js",
     "admin:build": "node dist/scripts/admin.js",
     "db:migrate": "node scripts/migrate.js",
-    "setup:env": "node scripts/setupEncryptionKey.js --full --cloudflare"
+    "setup:env": "node scripts/setupEncryptionKey.js --full --cloudflare",
+    "change:uri": "node dist/scripts/admin.js change:uri"
   },
   "dependencies": {
     "@libsql/client": "^0.15.15",

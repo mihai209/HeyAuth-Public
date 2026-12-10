@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "description": "Login/Register screen with ReactJS, ExpressJS, SQLite, MaterialUI, darkmode and encrypted data",
   "scripts": {
-    "setup": "sh ./setup.sh"
+    "setup": "sh ./setup.sh",
+    "change:uri": "sh ./admin.sh change:uri"
   },
   "workspaces": [
     "client",

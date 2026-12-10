@@ -36,12 +36,7 @@ tar -xzf "$temp/release.tar.gz" -C "$temp/app" --strip-components=1
 
 (
   cd "$temp/app"
-  if command -v pnpm >/dev/null 2>&1 && [ "$(pnpm --version)" = "12.21.0" ]; then
-    pnpm --filter @hey-auth/server install --prod --frozen-lockfile
-  else
-    command -v npx >/dev/null 2>&1 || fail 'Instalează pnpm 12.21.0 sau npx.'
-    npx --yes pnpm@12.21.0 --filter @hey-auth/server install --prod --frozen-lockfile
-  fi
+  ./prepare.sh
   if [ -t 1 ] && [ -r /dev/tty ]; then
     ./setup.sh </dev/tty
   else
