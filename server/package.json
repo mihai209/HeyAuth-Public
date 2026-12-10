@@ -1,0 +1,33 @@
+{
+  "name": "@hey-auth/server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ExpressJS backend with SQLite and encrypted passwords",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "admin": "node scripts/admin.js",
+    "seed": "node scripts/seed.js",
+    "setup:e_key": "node scripts/setupEncryptionKey.js",
+    "start:build": "node dist/server.js",
+    "admin:build": "node dist/scripts/admin.js",
+    "db:migrate": "node scripts/migrate.js",
+    "setup:env": "node scripts/setupEncryptionKey.js --full --cloudflare"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-validator": "^7.2.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.7",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

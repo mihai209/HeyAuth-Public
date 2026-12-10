@@ -1,0 +1,23 @@
+{
+  "name": "hey-auth",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Login/Register screen with ReactJS, ExpressJS, SQLite, MaterialUI, darkmode and encrypted data",
+  "scripts": {
+    "setup": "sh ./setup.sh"
+  },
+  "workspaces": [
+    "client",
+    "server",
+    "website"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "javascript-obfuscator": "4.1.1",
+    "typescript": "^5.9.3"
+  }
+}

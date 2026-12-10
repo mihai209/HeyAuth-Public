@@ -1,0 +1,638 @@
+locale: en
+name: English
+translations:
+  language.change: Change language
+  nav.open: Open navigation
+  nav.close: Close navigation
+  nav.workspace: Workspace
+  nav.system_active: System active
+  nav.account_menu: Account menu
+  nav.dashboard: Dashboard
+  nav.profile: Profile
+  nav.overview: Overview
+  nav.providers: Providers
+  nav.apps: Applications
+  nav.webhooks: Webhooks
+  nav.logs: Logs
+  nav.workspace_title: Workspace
+  nav.logout: Sign out
+  nav.identity_platform: Identity platform
+  nav.administrator: Administrator
+  nav.member: Member
+  auth.tagline: AUTHENTICATION, WITHOUT COMPROMISE
+  auth.hero_title: Your digital identity,
+  auth.hero_highlight: all in one place.
+  auth.hero_description: A simple and secure space to access your account and manage your identity.
+  auth.control_title: Clear control. Centralized access.
+  auth.brand_description: HeyAuth — your identity platform.
+  auth.welcome_back: Welcome back
+  auth.create_account: Create your account
+  auth.login_description: Sign in to continue to your workspace.
+  auth.register_description: Enter your details to get started.
+  auth.username: Username
+  auth.email: Email address
+  auth.password: Password
+  auth.confirm_password: Confirm password
+  auth.processing: Processing...
+  auth.login: Sign in
+  auth.register: Create account
+  auth.or: OR
+  auth.continue_github: Continue with GitHub
+  auth.continue_google: Continue with Google
+  auth.continue_discord: Continue with Discord
+  auth.no_account: Don't have an account yet?
+  auth.have_account: Already have an account?
+  auth.sign_up: Sign up
+  auth.sign_in: Sign in
+  auth.login_success: Signed in successfully
+  auth.register_success: Account created successfully
+  auth.generic_error: Something went wrong. Please try again.
+  auth.provider_unavailable: Could not check external sign-in availability.
+  auth.email_disabled: Email sign-in is disabled.
+  auth.register_hint: You can create a new account below.
+  auth.email_required: Email is required
+  auth.email_invalid: Invalid email address
+  auth.password_required: Password is required
+  auth.password_min: Password must be at least 6 characters
+  auth.username_required: Username is required
+  auth.username_min: Username must be at least 3 characters
+  auth.password_mismatch: Passwords do not match
+  auth.oauth_failed: External sign-in failed.
+  auth.discord_disabled: Discord sign-in is currently disabled.
+  auth.discord_state_invalid: Discord session verification failed. Please try again.
+  auth.discord_cancelled: Discord sign-in was cancelled.
+  auth.discord_failed: Discord sign-in failed. Please try again.
+  auth.discord_config_error: Discord is misconfigured. Contact an administrator.
+  auth.discord_email_unavailable: Your Discord account does not have a verified email address.
+  auth.discord_account_already_linked: This Discord account is already linked to another user.
+  auth.discord_guild_join_scope_missing: Discord did not grant the permission required for the configured server.
+  auth.discord_guild_join_failed: Discord sign-in succeeded, but joining the configured server failed.
+  auth.registration_disabled: Account registration is disabled.
+  auth.github_disabled: GitHub sign-in is currently disabled.
+  auth.github_state_invalid: GitHub session verification failed. Please try again.
+  auth.github_cancelled: GitHub sign-in was cancelled.
+  auth.github_failed: GitHub sign-in failed. Please try again.
+  auth.github_config_error: GitHub is misconfigured. Contact an administrator.
+  auth.github_email_unavailable: Your GitHub account does not have a verified email address.
+  auth.github_account_already_linked: This GitHub account is already linked to another user.
+  auth.google_disabled: Google sign-in is currently disabled.
+  auth.google_state_invalid: Google session verification failed. Please try again.
+  auth.google_cancelled: Google sign-in was cancelled.
+  auth.google_failed: Google sign-in failed. Please try again.
+  auth.google_config_error: Google is misconfigured. Contact an administrator.
+  auth.google_email_unavailable: Your Google account does not have a verified email address.
+  auth.google_account_already_linked: This Google account is already linked to another user.
+  dashboard.eyebrow: YOUR HEYAUTH WORKSPACE
+  dashboard.welcome: Welcome, {{username}}
+  dashboard.description: Manage your profile and account details from one place.
+  dashboard.view_profile: View profile
+  dashboard.account_details: Account details
+  dashboard.identity_info: Information associated with your identity.
+  account.username: Username
+  account.email: Email address
+  account.role: Platform role
+  account.id: Account ID
+  role.super_admin: Super admin
+  role.admin: Admin
+  role.user: User
+  callback.failed_title: Sign-in failed
+  callback.missing_code: The sign-in code is missing or expired.
+  callback.github_failed: GitHub sign-in failed. Please try again.
+  callback.back_to_signin: Back to sign in
+  callback.finishing: Completing sign-in with GitHub...
+  consent.app_approval: Application approval
+  consent.requests_access: "{{app}} is requesting access"
+  consent.signed_in_as: Signed in as
+  consent.invalid_request: The OAuth request is invalid.
+  consent.load_failed: The authorization request could not be loaded.
+  consent.decision_failed: Could not submit the authorization decision.
+  consent.permission_intro: Select the permissions you want to grant. The application will not receive access to unchecked permissions.
+  consent.redirect_notice: After your decision, you will return to
+  consent.must_select_scope: At least one permission must be approved. Continuing without permissions will fail and the application will not receive a token.
+  consent.deny: Deny
+  consent.approve: Approve selection
+  consent.processing: Processing...
+  consent.unavailable: The request is unavailable. Restart the connection from the client application.
+  consent.safety_notice: Deny the request if you do not recognize the application or do not want to grant it access.
+  connected.back_to_profile: Back to profile
+  connected.title: Connected applications
+  connected.description: View OAuth applications with access to your account and revoke access at any time.
+  connected.load_failed: Could not load connected applications.
+  connected.revoke_failed: Could not revoke application access.
+  connected.update_failed: Could not update application access.
+  connected.empty_title: No connected applications
+  connected.empty_description: OAuth applications you authorize will appear here.
+  connected.disabled: Disabled
+  connected.suspended: Access suspended
+  connected.active_tokens: "{{count}} active tokens"
+  connected.token_expired: Token expired
+  connected.last_authorized: "Last authorized: {{date}}"
+  connected.reactivate: Reactivate access
+  connected.suspend: Suspend access
+  connected.revoke: Revoke
+  connected.revoke_confirm_title: Revoke application access?
+  connected.revoke_confirm_body: "{{app}} will no longer be able to use HeyAuth tokens issued for your account. You will need to authorize it again to use it."
+  common.cancel: Cancel
+  connected.revoke_access: Revoke access
+  connected.revoking: Revoking...
+  connected.suspend_title: Suspend application access?
+  connected.reactivate_title: Reactivate application access?
+  connected.suspend_description: The application stays connected, but HeyAuth will reject its requests for your account and provide the reason below.
+  connected.suspension_reason: Suspension reason
+  connected.reactivate_description: HeyAuth will allow the application to access your account again. Existing tokens will work if they have not expired.
+  connected.updating: Updating...
+  connected.suspended_success: Access to "{{app}}" has been suspended.
+  connected.reactivated_success: Access to "{{app}}" has been reactivated.
+  connected.revoked_success: Access to "{{app}}" has been revoked.
+  connected.default_suspension_reason: Access was suspended by the user.
+  connected.scope_profile: Profile
+  connected.scope_email: Email
+  connected.scope_providers: Connected providers
+  providers.github: GitHub
+  providers.google: Google
+  providers.discord: Discord
+  profile.provider_linked: "{{provider}} account linked successfully."
+  profile.provider_already_linked: This {{provider}} account is already linked to your profile.
+  profile.provider_cancelled: Linking your {{provider}} account was cancelled.
+  profile.provider_disabled: "{{provider}} is no longer enabled."
+  profile.provider_state_invalid: "{{provider}} session verification failed. Please try again."
+  profile.provider_linked_elsewhere: This {{provider}} account is already linked to another user.
+  profile.account_unavailable: Your HeyAuth account is no longer available.
+  profile.provider_email_unverified: Your {{provider}} account does not have a verified email.
+  profile.provider_config_invalid: "{{provider}} is misconfigured."
+  profile.provider_link_failed: Could not link your {{provider}} account. Please try again.
+  profile.provider_generic_failed: Could not finish linking the external account.
+  profile.activity_load_failed: Could not load providers and activity.
+  profile.provider_link_start_failed: Could not start linking the provider.
+  profile.provider_log_title: "{{provider}} activity"
+  profile.provider_log_load_failed: Could not load the activity log.
+  profile.global_log: Global activity
+  profile.log_app_authorized: You authorized "{{app}}"
+  profile.log_app_revoked: You revoked access to "{{app}}"
+  profile.log_app_suspended: You suspended access to "{{app}}"
+  profile.log_app_reactivated: You reactivated access to "{{app}}"
+  profile.log_provider_login: Signed in with {{provider}}
+  profile.log_provider_linked: Linked {{provider}} account
+  profile.log_permissions_granted: Permissions granted
+  profile.no_activity: No activity has been recorded yet.
+  profile.oauth_application: OAuth application
+  profile.title: My profile
+  profile.description: Manage your information, connected accounts, and activity.
+  profile.account_information: Account information
+  profile.connected_accounts: Connected accounts
+  profile.connected_description: Link providers enabled by your administrator.
+  profile.oauth_apps: OAuth applications
+  profile.sessions: Sessions and devices
+  profile.permissions: Permissions
+  profile.no_providers: No external providers are currently enabled for users.
+  profile.account_linked: Account linked
+  profile.not_linked: Not linked
+  profile.connected: Connected
+  profile.log: Activity
+  profile.connect: Connect
+  profile.connecting: Connecting...
+  profile.recent_activity: Recent activity
+  profile.activity_description: Provider events associated with your account.
+  profile.back_to_dashboard: Back to dashboard
+  sessions.title: Sessions and devices
+  sessions.description: Review signed-in devices and end sessions you no longer use.
+  sessions.back_to_profile: Back to profile
+  sessions.unknown_device: Unknown device
+  sessions.current: Current session
+  sessions.last_activity: Last active
+  sessions.signed_in: Signed in
+  sessions.expires: Expires
+  sessions.sign_out_device: Sign out
+  sessions.sign_out_all: Sign out all devices
+  sessions.sign_out_all_title: Sign out everywhere?
+  sessions.sign_out_all_description: This ends every session, including this one. You will need to sign in again.
+  sessions.no_sessions: No active sessions were found.
+  sessions.load_failed: Could not load your sessions.
+  sessions.revoke_failed: Could not end this session.
+  sessions.revoke_all_failed: Could not end all sessions.
+  sessions.revoke_success: Session signed out.
+  common.close: Close
+  permissions.saved: Permissions were granted through {{provider}}.
+  permissions.cancelled: Authorization with {{provider}} was cancelled.
+  permissions.scopes_not_granted: "{{provider}} did not grant all selected permissions."
+  permissions.state_invalid: "{{provider}} authorization verification failed. Please try again."
+  permissions.failed: "{{provider}} authorization could not be completed."
+  permissions.config_invalid: "{{provider}} is misconfigured."
+  permissions.account_linked_elsewhere: The {{provider}} account is linked to another user.
+  permissions.revoke_failed: "{{provider}} could not revoke the existing grant."
+  permissions.disabled: "{{provider}} is disabled."
+  permissions.generic_error: Could not complete the permission grant.
+  permissions.load_failed: Could not load provider permissions.
+  permissions.grant_revoked: The {{provider}} grant was revoked at the provider.
+  permissions.save_failed: Could not save the selected permissions.
+  permissions.title: Provider permissions
+  permissions.description: Manage the permissions you can approve for HeyAuth applications.
+  permissions.info: Saving permissions redirects you to the provider to confirm them. HeyAuth stores tokens encrypted. Unchecking permissions revokes the external grant and requires reauthorization for the remaining permissions; unchecking all permissions revokes the grant.
+  permissions.approved_count: "{{count}} permissions approved"
+  permissions.active: Active
+  permissions.disabled_status: Disabled
+  permissions.connected_manage: Account connected · Manage permissions
+  permissions.not_connected_manage: Account not connected · Manage permissions
+  permissions.provider_title: "{{provider}} permissions"
+  permissions.dialog_description: Select the permissions to approve for HeyAuth applications. Uncheck a permission to revoke it. Saving opens the provider page for confirmation.
+  permissions.saving: Saving...
+  permissions.save: Save permissions
+  common.saving: Saving...
+  common.processing: Processing...
+  adminOverview.title: Overview
+  adminOverview.load_failed: Could not load user data.
+  adminOverview.role_updated: User role was updated.
+  adminOverview.role_update_failed: Could not update the user role.
+  adminOverview.user_deleted: User was deleted.
+  adminOverview.user_suspended: User was suspended.
+  adminOverview.user_reactivated: User access was restored.
+  adminOverview.action_failed: The action could not be completed.
+  adminOverview.empty_users: There are no users in the database.
+  adminOverview.total_users_zero: "Total users: 0"
+  adminOverview.description: An overview of platform users.
+  adminOverview.total_users: Total users
+  adminOverview.users: Users
+  adminOverview.user_count: "{{count}} accounts · manage roles and access"
+  adminOverview.search_user: Search users
+  adminOverview.status: Status
+  adminOverview.registered_at: Registered
+  adminOverview.action: Action
+  adminOverview.active: Active
+  adminOverview.suspended: Suspended
+  adminOverview.edit_role: Edit role
+  adminOverview.edit_role_for: Edit role for {{username}}
+  adminOverview.reactivate_access: Restore access
+  adminOverview.suspend_access: Suspend access
+  adminOverview.reactivate_user_access: Restore access for {{username}}
+  adminOverview.suspend_user_access: Suspend {{username}}
+  adminOverview.delete_user: Delete user
+  adminOverview.delete_user_aria: Delete user {{username}}
+  adminOverview.your_account: Your account
+  adminOverview.no_search_results: No users match your search.
+  adminOverview.edit_user: Edit user
+  adminOverview.edit_user_description: Update the role and access level for this account.
+  adminOverview.save_changes: Save changes
+  adminOverview.delete_user_confirm: Delete user?
+  adminOverview.delete_user_description: This account will be permanently deleted. This action cannot be undone.
+  adminOverview.suspend_user_description: This user will no longer be able to sign in, and existing sessions will be revoked.
+  adminOverview.reactivate_user_description: This user will be able to access their account again.
+  adminOverview.delete_permanently: Delete permanently
+  adminOverview.suspend_user: Suspend user
+  adminOverview.sessions_title: Active sessions
+  adminOverview.sessions_description: View and end this user's signed-in sessions.
+  adminOverview.sessions_load_failed: Could not load this user's sessions.
+  adminOverview.revoke_all_sessions: Sign out all
+  adminOverview.revoke_session: Sign out
+  adminOverview.no_sessions: This user has no active sessions.
+  adminOverview.revoke_session_title: End this session?
+  adminOverview.revoke_session_description: This device will be signed out immediately.
+  adminOverview.revoke_all_sessions_title: End all sessions?
+  adminOverview.revoke_all_sessions_description: This will sign {{username}} out on every device.
+  adminOverview.session_revoked: Session ended.
+  adminOverview.all_sessions_revoked: All sessions ended.
+  adminOverview.oauth_apps_title: Connected OAuth applications
+  adminOverview.oauth_apps_description: Review, suspend, or revoke applications authorized by this user.
+  adminOverview.oauth_apps_load_failed: Could not load this user's OAuth applications.
+  adminOverview.no_oauth_apps: This user has no connected OAuth applications.
+  adminOverview.oauth_app_active_status: Active
+  adminOverview.oauth_app_suspended_status: Suspended
+  adminOverview.oauth_app_suspend: Suspend access
+  adminOverview.oauth_app_resume: Restore access
+  adminOverview.oauth_app_revoke: Revoke access
+  adminOverview.oauth_app_suspend_title: Suspend application access?
+  adminOverview.oauth_app_suspend_description: "{{app}} will be unable to authorize {{username}} until access is restored."
+  adminOverview.oauth_app_suspend_reason: Reason for suspension
+  adminOverview.oauth_app_resume_title: Restore application access?
+  adminOverview.oauth_app_resume_description: Allow {{app}} to authorize {{username}} again.
+  adminOverview.oauth_app_revoke_title: Revoke application access?
+  adminOverview.oauth_app_revoke_description: Revoke all tokens and pending authorizations for {{app}} on {{username}}'s account.
+  adminOverview.oauth_app_suspended: Application access suspended.
+  adminOverview.oauth_app_resumed: Application access restored.
+  adminOverview.oauth_app_revoked: Application access revoked.
+  adminOverview.resource_action_failed: Could not complete the requested action.
+  adminLogs.load_failed: Could not load the activity log.
+  adminLogs.title: Activity log
+  adminLogs.description: Sign-ins, account changes, and configuration updates made by administrators.
+  adminLogs.search: Search actor, target, event, or details
+  adminLogs.source: Source
+  adminLogs.all_sources: All sources
+  adminLogs.source_admin: Admin audit
+  adminLogs.source_provider: User activity
+  adminLogs.all_events: All events
+  adminLogs.from_date: From date
+  adminLogs.to_date: To date
+  adminLogs.apply_filters: Apply filters
+  adminLogs.clear_filters: Clear
+  adminLogs.export: Export CSV
+  adminLogs.exporting: Preparing export...
+  adminLogs.export_failed: Could not export the activity log.
+  adminLogs.export_too_large: The export exceeds 10,000 events. Narrow the date range or filters.
+  adminLogs.invalid_filters: The audit filters or pagination settings are invalid.
+  adminLogs.actor: Actor
+  adminLogs.target: Target
+  adminLogs.event: Event
+  adminLogs.details: Details
+  adminLogs.timestamp: Date and time
+  adminLogs.empty_title: No events
+  adminLogs.empty_description: New events will appear here.
+  adminLogs.user_id: User #{{id}}
+  adminLogs.system: System
+  adminLogs.rows_per_page: "Rows per page:"
+  adminLogs.displayed_rows: "{{from}}–{{to}} of {{count}}"
+  adminLogs.more: more than {{to}}
+  adminLogs.target.user: User
+  adminLogs.target.provider: Provider
+  adminLogs.target.settings: Settings
+  adminLogs.target.app: Application
+  adminLogs.target.oauth_app: OAuth application
+  adminLogs.event.login: Sign-in
+  adminLogs.event.account_linked: Account linked
+  adminLogs.event.permissions_granted: Permissions granted
+  adminLogs.event.user.role_changed: Role updated
+  adminLogs.event.user.suspended: User suspended
+  adminLogs.event.user.reactivated: User reactivated
+  adminLogs.event.user.deleted: User deleted
+  adminLogs.event.user.session.revoked: User session revoked
+  adminLogs.event.user.sessions.revoked: User sessions revoked
+  adminLogs.event.user.oauth_app.suspended: User OAuth application access suspended
+  adminLogs.event.user.oauth_app.reactivated: User OAuth application access restored
+  adminLogs.event.user.oauth_app.revoked: User OAuth application access revoked
+  adminLogs.event.provider.updated: Provider configured
+  adminLogs.event.auth_settings.updated: Authentication settings updated
+  adminLogs.event.webhooks.updated: Webhook settings updated
+  adminLogs.event.app.created: Application created
+  adminLogs.event.app.updated: Application updated
+  adminLogs.event.app.secret_rotated: Application secret rotated
+  adminLogs.event.app.deleted: Application deleted
+  adminLegacy.load_failed: Could not load users.
+  adminLegacy.role_update_failed: Could not update the role.
+  adminLegacy.title: User administration
+  adminLegacy.role_hierarchy: "Roles: super_admin > admin > user"
+  adminLegacy.current_role: Current role
+  adminLegacy.change_role: Change role
+  adminLegacy.none: None
+  adminLegacy.role_help: Super admins have all permissions. Admins have limited permissions. Changes are applied to the list immediately.
+  common.confirm: Confirm
+  adminApps.load_failed: Could not load applications.
+  adminApps.stats_failed: Could not load statistics.
+  adminApps.copy_failed: Could not copy the value to the clipboard.
+  adminApps.avatar_invalid: The image must be PNG, JPEG, WebP, or GIF and no larger than 128 KB.
+  adminApps.avatar_read_failed: Could not read the image file.
+  adminApps.updated: Application updated.
+  adminApps.deleted: Application deleted.
+  adminApps.save_failed: Could not save the application.
+  adminApps.action_failed: The action could not be completed.
+  adminApps.copied: "{{label}} copied."
+  adminApps.all_apps: All applications
+  adminApps.active: Active
+  adminApps.disabled: Disabled
+  adminApps.general: General
+  adminApps.users: Users
+  adminApps.security: Security
+  adminApps.general_description: Application information and identity.
+  adminApps.edit_app: Edit application
+  adminApps.created_on: "Created {{date}}"
+  adminApps.app_id: App ID
+  adminApps.copy: Copy
+  adminApps.oauth_description: Configure the URLs used for authorization.
+  adminApps.callback: HeyAuth callback
+  adminApps.allowed_redirects: Allowed redirect URLs
+  adminApps.callback_help: Add this URL to your application's OAuth settings.
+  adminApps.redirects_help: These URLs can receive the OAuth response after authorization.
+  adminApps.edit_oauth: Edit OAuth2 configuration
+  adminApps.connected_users: Connected users
+  adminApps.connected_users_description: Accounts that authorized this application and received an OAuth token.
+  adminApps.tokens_issued: Tokens issued
+  adminApps.tokens_active: Active tokens
+  adminApps.first_connected: First connected
+  adminApps.last_connected: Last connected
+  adminApps.no_connected_users: No users have authorized this application yet.
+  adminApps.security_description: Manage the application's secret and access status.
+  adminApps.secret_id: Secret
+  adminApps.secret_not_revealed: The secret is stored securely and cannot be shown again.
+  adminApps.rotate_secret: Rotate secret
+  adminApps.delete_app: Delete application
+  adminApps.delete_description: This application will no longer be able to use HeyAuth OAuth.
+  adminApps.section_missing: This section does not exist.
+  adminApps.not_found: Application not found
+  adminApps.back_to_apps: Back to applications
+  adminApps.title: OAuth applications
+  adminApps.description: Register applications that will integrate with HeyAuth.
+  adminApps.new_app: New application
+  adminApps.copy_callback: Copy HeyAuth callback
+  adminApps.intermediate_callback: HeyAuth intermediate callback
+  adminApps.intermediate_callback_description: HeyAuth uses this intermediate callback and redirects the result to one of the application's allowed callback URLs.
+  adminApps.empty_title: No applications registered
+  adminApps.empty_description: Create an application to generate an App ID and a dedicated secret.
+  adminApps.configure: Configure
+  adminApps.rotate_secret_for: Generate a new secret for {{app}}
+  adminApps.delete_app_aria: Delete {{app}}
+  adminApps.app_name: Application name
+  adminApps.redirects_editor_help: "Add one URL per line, for example https://app.example/heyauth/callback. HTTPS is required except for localhost."
+  adminApps.application: Application
+  adminApps.avatar_optional: Avatar URL (optional)
+  adminApps.upload_avatar: Upload avatar (max. 128 KB)
+  adminApps.app_active: Application active
+  adminApps.app_disabled: Application disabled
+  adminApps.app_id_help: The App ID is public and cannot be changed.
+  adminApps.secret_notice: The application secret is shown only once when created or rotated. HeyAuth stores only its cryptographic hash.
+  adminApps.save: Save
+  adminApps.create_app: Create application
+  adminApps.save_secret_title: Save application secret
+  adminApps.save_secret_warning: The secret will not be shown again after this window closes. Copy it and store it somewhere safe.
+  adminApps.secret_saved: I have saved the secret
+  adminApps.delete_confirm: Delete application?
+  adminApps.rotate_confirm: Generate a new secret?
+  adminApps.delete_confirm_description: '"{{app}}" will be deleted.'
+  adminApps.rotate_confirm_description: The current secret for "{{app}}" will become invalid.
+  adminApps.redirect_count_one: "{{count}} allowed redirect URL"
+  adminApps.redirect_count_many: "{{count}} allowed redirect URLs"
+  oauthScopes.profile_read.name: HeyAuth profile
+  oauthScopes.profile_read.description: Access your HeyAuth account ID and username.
+  oauthScopes.email_read.name: Email address
+  oauthScopes.email_read.description: Access the email address associated with your account.
+  oauthScopes.providers_read.name: Connected providers
+  oauthScopes.providers_read.description: Access the list of providers connected to your account.
+  providerScopes.google.gmail_readonly.name: "Gmail: read"
+  providerScopes.google.gmail_readonly.description: Allows HeyAuth applications to read your Gmail messages.
+  providerScopes.google.gmail_send.name: "Gmail: send"
+  providerScopes.google.gmail_send.description: Allows HeyAuth applications to send Gmail messages.
+  providerScopes.google.drive_file.name: "Google Drive: selected files"
+  providerScopes.google.drive_file.description: Access files created or explicitly selected by the application.
+  providerScopes.google.drive_readonly.name: "Google Drive: read"
+  providerScopes.google.drive_readonly.description: Allows reading files from Google Drive.
+  providerScopes.google.calendar_readonly.name: "Google Calendar: read"
+  providerScopes.google.calendar_readonly.description: Allows reading calendars and events.
+  providerScopes.google.contacts_readonly.name: "Google Contacts: read"
+  providerScopes.google.contacts_readonly.description: Allows reading Google contacts.
+  providerScopes.github.public_repo.name: Public repositories
+  providerScopes.github.public_repo.description: Allows access to public repositories and modifying them.
+  providerScopes.github.repo.name: All repositories
+  providerScopes.github.repo.description: Allows full access to public and private repositories.
+  providerScopes.github.read_org.name: Organizations
+  providerScopes.github.read_org.description: Allows reading organization membership.
+  providerScopes.github.notifications.name: Notifications
+  providerScopes.github.notifications.description: Allows reading and managing GitHub notifications.
+  providerScopes.github.gist.name: Gists
+  providerScopes.github.gist.description: Allows reading and creating gists.
+  providerScopes.discord.guilds.name: Discord servers
+  providerScopes.discord.guilds.description: Allows reading the list of Discord servers you belong to.
+  common.got_it: Got it
+  providerAdmin.title: Identity providers
+  providerAdmin.description: Configure external sign-in methods available to users.
+  providerAdmin.description.github: Sign in and link GitHub accounts.
+  providerAdmin.description.google: Sign in and link Google accounts.
+  providerAdmin.description.discord: Sign in and link Discord accounts.
+  providerAdmin.description.twitch: Sign in with your Twitch profile.
+  providerAdmin.description.reddit: Sign in and link a Reddit account.
+  providerAdmin.description.facebook: Sign in with a Facebook account.
+  providerAdmin.description.twitter: Sign in and link a Twitter / X account.
+  providerAdmin.guides_tooltip: GitHub, Google, and Discord setup guides
+  providerAdmin.open_guides: Open OAuth setup guides
+  providerAdmin.load_failed: Could not load provider settings.
+  providerAdmin.google_load_failed: Could not load Google settings.
+  providerAdmin.discord_load_failed: Could not load Discord settings.
+  providerAdmin.auth_settings_load_failed: Could not load authentication settings.
+  providerAdmin.github_save_failed: Could not save GitHub settings.
+  providerAdmin.auth_settings_save_failed: Could not save authentication settings.
+  providerAdmin.google_saved: Google settings saved.
+  providerAdmin.discord_saved: Discord settings saved.
+  providerAdmin.github_saved: GitHub settings saved.
+  providerAdmin.auth_settings_saved: Authentication policies saved.
+  providerAdmin.save_failed: Could not save {{provider}} settings.
+  providerAdmin.open_settings: Open {{provider}} settings
+  providerAdmin.loading: Loading
+  providerAdmin.active: Active
+  providerAdmin.disabled: Disabled
+  providerAdmin.not_configured: Not configured
+  providerAdmin.coming_soon: Coming soon
+  providerAdmin.open_settings_label: Open settings
+  providerAdmin.details: Details
+  providerAdmin.auth_policies: Authentication policies
+  providerAdmin.auth_policies_description: Control local sign-in and account creation on the platform.
+  providerAdmin.email_login: Email and password sign-in
+  providerAdmin.email_login_help: When disabled, external sign-in through enabled providers remains available.
+  providerAdmin.registration: New account registration
+  providerAdmin.registration_help: When disabled, new users cannot register through external providers either.
+  providerAdmin.save_policies: Save policies
+  providerAdmin.configuration_title: Configure {{provider}}
+  providerAdmin.redirect_uri: Redirect URI
+  providerAdmin.client_id: Client ID
+  providerAdmin.client_secret: Client Secret
+  providerAdmin.secret_kept_placeholder: Secret saved; enter a value only to replace it
+  providerAdmin.secret_kept_help: The existing secret is hidden. Leave this blank to keep it.
+  providerAdmin.secret_encrypted_help: The secret is encrypted before it is saved.
+  providerAdmin.secret_not_returned: The secret is never returned to the interface after saving.
+  providerAdmin.server_id_optional: Server ID (optional)
+  providerAdmin.server_id_help: Automatic server joining is disabled when the Server ID is empty.
+  providerAdmin.discord_bot_token: Discord Bot Token
+  providerAdmin.bot_token_kept_placeholder: Bot Token saved; enter a value only to replace it
+  providerAdmin.bot_token_kept_help: The existing token is encrypted and hidden. Leave this blank to keep it.
+  providerAdmin.bot_token_required_help: Required with a Server ID. The token is encrypted when saved.
+  providerAdmin.discord_auto_join_info: The application bot must already be in the server. At sign-in, HeyAuth requests the Discord guilds.join permission and uses it to add the user.
+  providerAdmin.enable_provider: Enable {{provider}}
+  providerAdmin.enable_provider_help: Allow users to sign in and link {{provider}} accounts.
+  providerAdmin.save_settings: Save settings
+  providerAdmin.google_setup_info: Create a Web application OAuth Client ID in Google Cloud Console and add the Redirect URI shown here.
+  providerAdmin.discord_setup_info: Create an application in Discord Developer Portal and add the Redirect URI shown here under OAuth2 → General. Server auto-join is optional.
+  webhooks.title: Event webhooks
+  webhooks.description: Send selected HeyAuth events to a Discord channel or an HTTPS JSON endpoint.
+  webhooks.configuration: Destination and delivery
+  webhooks.destination_configured: The encrypted destination is configured.
+  webhooks.destination_not_configured: No destination has been saved yet.
+  webhooks.enabled: Enable webhook delivery
+  webhooks.destination_type: Destination type
+  webhooks.discord: Discord Incoming Webhook
+  webhooks.discord_embed: Format Discord messages as embeds
+  webhooks.json: HTTP JSON
+  webhooks.discord_url: Discord webhook URL
+  webhooks.json_url: HTTPS endpoint URL
+  webhooks.destination_saved_hint: Leave blank to keep the encrypted URL already saved.
+  webhooks.destination_required_hint: Enter the destination URL. Only public HTTPS endpoints are allowed.
+  webhooks.signing_secret: HMAC signing secret
+  webhooks.secret_saved_hint: Secret saved; leave blank to keep it
+  webhooks.secret_required_hint: Enter a secret with at least 32 characters
+  webhooks.signing_secret_help: Requests include an X-HeyAuth-Signature-256 SHA-256 HMAC header.
+  webhooks.events: Events to send
+  webhooks.event.user_created: User created
+  webhooks.event.user_login: User signed in
+  webhooks.event.account_linked: Account linked
+  webhooks.event.permissions_granted: Permissions granted
+  webhooks.event.authorization_revoked: Authorization revoked
+  webhooks.event_description.user_created: A local or provider-based account was created.
+  webhooks.event_description.user_login: A user signed in through email or an external provider.
+  webhooks.event_description.account_linked: An external identity was linked to an account.
+  webhooks.event_description.permissions_granted: Permissions were approved for a provider or OAuth app.
+  webhooks.event_description.authorization_revoked: OAuth app access was revoked.
+  webhooks.timeout: Request timeout (ms)
+  webhooks.timeout_help: Between 1,000 and 30,000 milliseconds.
+  webhooks.max_retries: Maximum retries
+  webhooks.retry_help: Retries use exponential backoff; choose 0–8 retries.
+  webhooks.saving: Saving...
+  webhooks.save: Save configuration
+  webhooks.testing: Sending...
+  webhooks.send_test: Send test
+  webhooks.delivery_history: Delivery history
+  webhooks.history_description: Recent deliveries, attempts, and safe error codes. Secrets and payload data are not shown.
+  webhooks.no_deliveries: No deliveries yet.
+  webhooks.event_column: Event
+  webhooks.status_column: Status
+  webhooks.attempts_column: Attempts
+  webhooks.last_attempt_column: Last attempt
+  webhooks.error_column: Last error
+  webhooks.test_event: Test delivery
+  webhooks.status.pending: Pending
+  webhooks.status.delivering: Delivering
+  webhooks.status.delivered: Delivered
+  webhooks.status.failed: Failed
+  webhooks.load_failed: Could not load webhook settings or history.
+  webhooks.history_failed: Could not refresh delivery history.
+  webhooks.save_failed: Could not save webhook settings.
+  webhooks.saved: Webhook settings saved.
+  webhooks.test_failed: Test delivery failed. Check the destination and delivery history.
+  webhooks.test_succeeded: Test delivery succeeded.
+  webhooks.invalid_settings: Check the selected events, timeout, and retry settings.
+  webhooks.invalid_destination: Enter a valid HTTPS destination. Discord URLs must be Discord Incoming Webhooks.
+  webhooks.destination_required: A destination URL is required.
+  webhooks.destination_blocked: The destination resolves to a private or reserved network and was blocked.
+  webhooks.destination_unavailable: The destination DNS lookup failed.
+  webhooks.destination_timeout: The destination DNS lookup timed out.
+  webhooks.encryption_unavailable: Secret encryption is unavailable. Configure the server encryption key first.
+  webhooks.invalid_signing_secret: The HMAC secret must be between 32 and 512 characters.
+  webhooks.signing_secret_required: An HMAC signing secret is required for JSON webhooks.
+  webhooks.not_configured: Save a destination before sending a test.
+  webhooks.delivery_timeout: Delivery timed out.
+  webhooks.delivery_error: Delivery failed.
+  providerAdmin.google_redirect_help: This URI must exactly match the one configured in Google Cloud.
+  providerAdmin.discord_redirect_help: Add this URI to the Redirects list for your Discord application.
+  providerAdmin.github_setup_info: Copy the platform Redirect URI exactly into your GitHub OAuth App settings.
+  providerAdmin.github_redirect_help: Add this address to the Authorization callback URL field in GitHub.
+  providerAdmin.not_available_yet: This provider is not configurable yet.
+  providerAdmin.configure_github_instead: For now, you can configure GitHub sign-in from the provider list.
+  providerAdmin.guide_title: "{{provider}} OAuth setup guide"
+  providerAdmin.configure_provider: Configure {{provider}}
+  providerAdmin.guide.activate.title: Enable the provider
+  providerAdmin.guide.activate.github: Save the settings and enable the provider to make it available to users.
+  providerAdmin.guide.activate.discord: Save the settings and enable Discord sign-in and account linking.
+  providerAdmin.guide.configure_activate.title: Configure and enable
+  providerAdmin.guide.github.1.title: Create a GitHub OAuth application
+  providerAdmin.guide.github.1.body: In GitHub, open Settings → Developer settings → OAuth Apps and select New OAuth App.
+  providerAdmin.guide.github.2.title: Add the platform URLs
+  providerAdmin.guide.github.2.body: Set Homepage URL to the public platform address, then copy the Redirect URI shown in HeyAuth into Authorization callback URL.
+  providerAdmin.guide.github.3.title: Enter the application credentials
+  providerAdmin.guide.github.3.body: Copy the Client ID and Client Secret from GitHub into the provider settings. The secret is encrypted before storage.
+  providerAdmin.guide.google.1.title: Open Google Cloud Console
+  providerAdmin.guide.google.1.body: Select or create a project, then configure Google Auth Platform and the OAuth consent screen.
+  providerAdmin.guide.google.2.title: Create an OAuth Client ID
+  providerAdmin.guide.google.2.body: Under APIs & Services → Credentials, create a Web application OAuth Client ID.
+  providerAdmin.guide.google.3.title: Add the HeyAuth Redirect URI
+  providerAdmin.guide.google.3.body: Copy the URI shown in HeyAuth's Google settings into Authorized redirect URIs for the OAuth client.
+  providerAdmin.guide.google.4.body: Enter the Client ID and Client Secret in HeyAuth. The secret is encrypted when saved; enable the provider to allow sign-in and account linking.
+  providerAdmin.guide.discord.1.title: Create an application in Discord Developer Portal
+  providerAdmin.guide.discord.1.body: Open Applications and create or select the Discord application you will use with HeyAuth.
+  providerAdmin.guide.discord.2.title: Configure OAuth2 redirects
+  providerAdmin.guide.discord.2.body: Under OAuth2 → General, add the Redirect URI shown in HeyAuth. It must match exactly.
+  providerAdmin.guide.discord.3.title: Copy the OAuth2 credentials
+  providerAdmin.guide.discord.3.body: Copy the Client ID and Client Secret from Discord into HeyAuth. The secret is encrypted before storage.
+  providerAdmin.guide.discord.4.title: Configure optional server auto-join
+  providerAdmin.guide.discord.4.body: To add users to a server at sign-in, enter its Server ID and a Bot Token. The bot must already be in the server; leaving the Server ID blank disables auto-join.

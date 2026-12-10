@@ -1,0 +1,638 @@
+locale: ro
+name: Română
+translations:
+  language.change: Schimbă limba
+  nav.open: Deschide navigarea
+  nav.close: Închide navigarea
+  nav.workspace: Spațiu de lucru
+  nav.system_active: Sistem activ
+  nav.account_menu: Meniu cont
+  nav.dashboard: Dashboard
+  nav.profile: Profil
+  nav.overview: Prezentare
+  nav.providers: Furnizori
+  nav.apps: Aplicații
+  nav.webhooks: Webhook-uri
+  nav.logs: Jurnal
+  nav.workspace_title: Spațiu de lucru
+  nav.logout: Delogare
+  nav.identity_platform: Platformă de identitate
+  nav.administrator: Administrator
+  nav.member: Membru
+  auth.tagline: AUTENTIFICARE, FĂRĂ COMPROMISURI
+  auth.hero_title: Identitatea ta digitală,
+  auth.hero_highlight: într-un singur loc.
+  auth.hero_description: Un spațiu simplu și sigur pentru accesul la contul tău și administrarea identității.
+  auth.control_title: Control clar. Acces centralizat.
+  auth.brand_description: HeyAuth — platforma ta de identitate.
+  auth.welcome_back: Bine ai revenit
+  auth.create_account: Creează-ți contul
+  auth.login_description: Autentifică-te pentru a continua către spațiul tău.
+  auth.register_description: Completează detaliile pentru a începe.
+  auth.username: Nume de utilizator
+  auth.email: Adresă de email
+  auth.password: Parolă
+  auth.confirm_password: Confirmă parola
+  auth.processing: Se procesează...
+  auth.login: Autentificare
+  auth.register: Creează cont
+  auth.or: SAU
+  auth.continue_github: Continuă cu GitHub
+  auth.continue_google: Continuă cu Google
+  auth.continue_discord: Continuă cu Discord
+  auth.no_account: Nu ai încă un cont?
+  auth.have_account: Ai deja un cont?
+  auth.sign_up: Înregistrează-te
+  auth.sign_in: Autentifică-te
+  auth.login_success: Autentificare reușită
+  auth.register_success: Cont creat cu succes
+  auth.generic_error: A apărut o eroare. Încearcă din nou.
+  auth.provider_unavailable: Nu s-a putut verifica disponibilitatea autentificării externe.
+  auth.email_disabled: Autentificarea cu email este dezactivată.
+  auth.register_hint: Poți crea un cont nou mai jos.
+  auth.email_required: Email-ul este necesar
+  auth.email_invalid: Email invalid
+  auth.password_required: Parola este necesară
+  auth.password_min: Minimum 6 caractere
+  auth.username_required: Numele este necesar
+  auth.username_min: Minimum 3 caractere
+  auth.password_mismatch: Parolele nu se potrivesc
+  auth.oauth_failed: Autentificarea externă nu a reușit.
+  auth.discord_disabled: Autentificarea cu Discord este momentan dezactivată.
+  auth.discord_state_invalid: Verificarea sesiunii Discord a eșuat. Încearcă din nou.
+  auth.discord_cancelled: Autentificarea cu Discord a fost anulată.
+  auth.discord_failed: Autentificarea cu Discord a eșuat. Încearcă din nou.
+  auth.discord_config_error: Configurarea Discord este invalidă. Contactează administratorul.
+  auth.discord_email_unavailable: Contul Discord nu are o adresă de email verificată.
+  auth.discord_account_already_linked: Acest cont Discord este deja asociat altui utilizator.
+  auth.discord_guild_join_scope_missing: Discord nu a acordat permisiunea necesară pentru serverul configurat.
+  auth.discord_guild_join_failed: Autentificarea Discord a reușit, dar adăugarea pe serverul configurat a eșuat.
+  auth.registration_disabled: Înregistrarea conturilor este dezactivată.
+  auth.github_disabled: Autentificarea cu GitHub este momentan dezactivată.
+  auth.github_state_invalid: Verificarea sesiunii GitHub a eșuat. Încearcă din nou.
+  auth.github_cancelled: Autentificarea cu GitHub a fost anulată.
+  auth.github_failed: Autentificarea cu GitHub a eșuat. Încearcă din nou.
+  auth.github_config_error: Configurarea GitHub este invalidă. Contactează administratorul.
+  auth.github_email_unavailable: Contul GitHub nu are o adresă de email verificată.
+  auth.github_account_already_linked: Acest cont GitHub este deja asociat altui utilizator.
+  auth.google_disabled: Autentificarea cu Google este momentan dezactivată.
+  auth.google_state_invalid: Verificarea sesiunii Google a eșuat. Încearcă din nou.
+  auth.google_cancelled: Autentificarea cu Google a fost anulată.
+  auth.google_failed: Autentificarea cu Google a eșuat. Încearcă din nou.
+  auth.google_config_error: Configurarea Google este invalidă. Contactează administratorul.
+  auth.google_email_unavailable: Contul Google nu are o adresă de email verificată.
+  auth.google_account_already_linked: Acest cont Google este deja asociat altui utilizator.
+  dashboard.eyebrow: SPAȚIUL TĂU HEYAUTH
+  dashboard.welcome: Bine ai venit, {{username}}
+  dashboard.description: Gestionează-ți profilul și detaliile contului dintr-un singur loc.
+  dashboard.view_profile: Vezi profilul
+  dashboard.account_details: Detalii cont
+  dashboard.identity_info: Informații asociate identității tale.
+  account.username: Nume de utilizator
+  account.email: Adresă de email
+  account.role: Rol în platformă
+  account.id: ID cont
+  role.super_admin: Super admin
+  role.admin: Administrator
+  role.user: Utilizator
+  callback.failed_title: Autentificarea nu a reușit
+  callback.missing_code: Codul de autentificare lipsește sau a expirat.
+  callback.github_failed: Autentificarea cu GitHub nu a reușit. Încearcă din nou.
+  callback.back_to_signin: Înapoi la autentificare
+  callback.finishing: Se finalizează autentificarea cu GitHub...
+  consent.app_approval: Aprobare aplicație
+  consent.requests_access: "{{app}} solicită acces"
+  consent.signed_in_as: Autentificat ca
+  consent.invalid_request: Cererea OAuth nu este validă.
+  consent.load_failed: Cererea de autorizare nu a putut fi încărcată.
+  consent.decision_failed: Decizia de autorizare nu a putut fi trimisă.
+  consent.permission_intro: Selectează permisiunile pe care vrei să le acorzi. Aplicația nu va primi acces la permisiunile debifate.
+  consent.redirect_notice: După decizie, vei reveni la
+  consent.must_select_scope: Trebuie aprobată cel puțin o permisiune. Continuarea fără permisiuni va eșua și aplicația nu va primi un token.
+  consent.deny: Refuză
+  consent.approve: Aprobă selecția
+  consent.processing: Se procesează...
+  consent.unavailable: Cererea nu este disponibilă. Repornește conectarea din aplicația client.
+  consent.safety_notice: Refuză cererea dacă nu recunoști aplicația sau nu vrei să îi acorzi acces.
+  connected.back_to_profile: Înapoi la profil
+  connected.title: Aplicații conectate
+  connected.description: Vezi aplicațiile OAuth care au primit acces la contul tău și revocă accesul oricând.
+  connected.load_failed: Aplicațiile conectate nu au putut fi încărcate.
+  connected.revoke_failed: Accesul aplicației nu a putut fi revocat.
+  connected.update_failed: Starea accesului aplicației nu a putut fi actualizată.
+  connected.empty_title: Nicio aplicație conectată
+  connected.empty_description: Aplicațiile OAuth pe care le autorizezi vor apărea aici.
+  connected.disabled: Dezactivată
+  connected.suspended: Acces suspendat
+  connected.active_tokens: "{{count}} tokenuri active"
+  connected.token_expired: Token expirat
+  connected.last_authorized: "Ultima autorizare: {{date}}"
+  connected.reactivate: Reactivează accesul
+  connected.suspend: Suspendă accesul
+  connected.revoke: Revocă
+  connected.revoke_confirm_title: Revoci accesul aplicației?
+  connected.revoke_confirm_body: "{{app}} nu va mai putea folosi tokenurile HeyAuth emise pentru contul tău. Pentru a o folosi din nou, va trebui să o autorizezi din nou."
+  common.cancel: Anulează
+  connected.revoke_access: Revocă accesul
+  connected.revoking: Se revocă...
+  connected.suspend_title: Suspendă accesul aplicației?
+  connected.reactivate_title: Reactivează accesul aplicației?
+  connected.suspend_description: Aplicația rămâne conectată, dar HeyAuth va refuza cererile ei pentru contul tău și îi va trimite motivul de mai jos.
+  connected.suspension_reason: Motivul suspendării
+  connected.reactivate_description: HeyAuth va permite din nou accesul aplicației. Tokenurile existente vor funcționa dacă nu au expirat.
+  connected.updating: Se actualizează...
+  connected.suspended_success: Accesul aplicației "{{app}}" a fost suspendat.
+  connected.reactivated_success: Accesul aplicației "{{app}}" a fost reactivat.
+  connected.revoked_success: Accesul aplicației "{{app}}" a fost revocat.
+  connected.default_suspension_reason: Accesul a fost suspendat de utilizator.
+  connected.scope_profile: Profil
+  connected.scope_email: Email
+  connected.scope_providers: Provideri conectați
+  providers.github: GitHub
+  providers.google: Google
+  providers.discord: Discord
+  profile.provider_linked: Contul {{provider}} a fost asociat cu succes.
+  profile.provider_already_linked: Acest cont {{provider}} este deja asociat profilului tău.
+  profile.provider_cancelled: Asocierea contului {{provider}} a fost anulată.
+  profile.provider_disabled: Providerul {{provider}} nu mai este activ.
+  profile.provider_state_invalid: Verificarea sesiunii {{provider}} a eșuat. Încearcă din nou.
+  profile.provider_linked_elsewhere: Contul {{provider}} este deja asociat altui utilizator.
+  profile.account_unavailable: Contul HeyAuth nu mai este disponibil.
+  profile.provider_email_unverified: Contul {{provider}} nu are un email verificat.
+  profile.provider_config_invalid: Configurarea {{provider}} este invalidă.
+  profile.provider_link_failed: Nu s-a putut asocia contul {{provider}}. Încearcă din nou.
+  profile.provider_generic_failed: Nu s-a putut finaliza asocierea contului extern.
+  profile.activity_load_failed: Nu s-au putut încărca providerii și activitatea.
+  profile.provider_link_start_failed: Nu s-a putut porni asocierea providerului.
+  profile.provider_log_title: Activitate {{provider}}
+  profile.provider_log_load_failed: Nu s-a putut încărca jurnalul.
+  profile.global_log: Activitate globală
+  profile.log_app_authorized: Ai autorizat aplicația "{{app}}"
+  profile.log_app_revoked: Ai revocat accesul aplicației "{{app}}"
+  profile.log_app_suspended: Ai suspendat accesul aplicației "{{app}}"
+  profile.log_app_reactivated: Ai reactivat accesul aplicației "{{app}}"
+  profile.log_provider_login: Autentificare prin {{provider}}
+  profile.log_provider_linked: Cont {{provider}} asociat
+  profile.log_permissions_granted: Permisiuni acordate
+  profile.no_activity: Nu există activitate înregistrată încă.
+  profile.oauth_application: Aplicație OAuth
+  profile.title: Profilul meu
+  profile.description: Gestionează-ți informațiile, conturile conectate și activitatea.
+  profile.account_information: Informații cont
+  profile.connected_accounts: Conturi conectate
+  profile.connected_description: Asociază providerii activați de administrator.
+  profile.oauth_apps: Aplicații OAuth
+  profile.sessions: Sesiuni și dispozitive
+  profile.permissions: Permisiuni
+  profile.no_providers: Momentan nu există provideri externi activați pentru utilizatori.
+  profile.account_linked: Cont asociat
+  profile.not_linked: Nu este asociat
+  profile.connected: Conectat
+  profile.log: Jurnal
+  profile.connect: Conectează
+  profile.connecting: Se conectează...
+  profile.recent_activity: Activitate recentă
+  profile.activity_description: Jurnalul evenimentelor providerilor asociați contului tău.
+  profile.back_to_dashboard: Înapoi la dashboard
+  sessions.title: Sesiuni și dispozitive
+  sessions.description: Verifică dispozitivele conectate și închide sesiunile pe care nu le mai folosești.
+  sessions.back_to_profile: Înapoi la profil
+  sessions.unknown_device: Dispozitiv necunoscut
+  sessions.current: Sesiunea curentă
+  sessions.last_activity: Ultima activitate
+  sessions.signed_in: Autentificat la
+  sessions.expires: Expiră la
+  sessions.sign_out_device: Deconectează
+  sessions.sign_out_all: Deconectează toate dispozitivele
+  sessions.sign_out_all_title: Deconectezi toate sesiunile?
+  sessions.sign_out_all_description: Această acțiune închide toate sesiunile, inclusiv pe cea curentă. Va trebui să te autentifici din nou.
+  sessions.no_sessions: Nu au fost găsite sesiuni active.
+  sessions.load_failed: Sesiunile nu au putut fi încărcate.
+  sessions.revoke_failed: Sesiunea nu a putut fi închisă.
+  sessions.revoke_all_failed: Sesiunile nu au putut fi închise.
+  sessions.revoke_success: Sesiunea a fost închisă.
+  common.close: Închide
+  permissions.saved: Permisiunile au fost acordate prin {{provider}}.
+  permissions.cancelled: Autorizarea {{provider}} a fost anulată.
+  permissions.scopes_not_granted: "{{provider}} nu a acordat toate permisiunile selectate."
+  permissions.state_invalid: Verificarea autorizării {{provider}} a eșuat. Încearcă din nou.
+  permissions.failed: Autorizarea {{provider}} nu a putut fi finalizată.
+  permissions.config_invalid: Configurarea {{provider}} este invalidă.
+  permissions.account_linked_elsewhere: Contul {{provider}} este asociat altui utilizator.
+  permissions.revoke_failed: "{{provider}} nu a putut revoca grantul existent."
+  permissions.disabled: Providerul {{provider}} este dezactivat.
+  permissions.generic_error: Nu s-a putut finaliza acordarea permisiunilor.
+  permissions.load_failed: Nu s-au putut încărca permisiunile providerilor.
+  permissions.grant_revoked: Grantul {{provider}} a fost revocat la provider.
+  permissions.save_failed: Nu s-au putut salva permisiunile selectate.
+  permissions.title: Permisiuni provideri
+  permissions.description: Gestionează permisiunile pe care le vei putea aproba aplicațiilor HeyAuth.
+  permissions.info: Salvarea permisiunilor te va duce la provider pentru confirmare. HeyAuth păstrează tokenurile criptat. Debifarea unor permisiuni revocă grantul extern și cere reautorizarea celor rămase; debifarea tuturor revocă grantul.
+  permissions.approved_count: "{{count}} permisiuni aprobate"
+  permissions.active: Activ
+  permissions.disabled_status: Dezactivat
+  permissions.connected_manage: Cont conectat · Gestionează permisiunile
+  permissions.not_connected_manage: Cont neconectat · Gestionează permisiunile
+  permissions.provider_title: Permisiuni {{provider}}
+  permissions.dialog_description: Bifează permisiunile pe care le aprobi pentru aplicațiile HeyAuth. Debifează o permisiune pentru a o revoca. Salvarea va deschide pagina providerului pentru confirmare.
+  permissions.saving: Se salvează...
+  permissions.save: Salvează permisiunile
+  common.saving: Se salvează...
+  common.processing: Se procesează...
+  adminOverview.title: Prezentare generală
+  adminOverview.load_failed: Nu s-au putut încărca datele utilizatorilor.
+  adminOverview.role_updated: Rolul utilizatorului a fost actualizat.
+  adminOverview.role_update_failed: Nu s-a putut actualiza rolul utilizatorului.
+  adminOverview.user_deleted: Utilizatorul a fost șters.
+  adminOverview.user_suspended: Utilizatorul a fost suspendat.
+  adminOverview.user_reactivated: Accesul utilizatorului a fost restabilit.
+  adminOverview.action_failed: Acțiunea nu a putut fi finalizată.
+  adminOverview.empty_users: Nu există niciun utilizator în baza de date.
+  adminOverview.total_users_zero: "Total utilizatori: 0"
+  adminOverview.description: O privire de ansamblu asupra utilizatorilor platformei.
+  adminOverview.total_users: Total utilizatori
+  adminOverview.users: Utilizatori
+  adminOverview.user_count: "{{count}} conturi · gestionează rolurile și accesul"
+  adminOverview.search_user: Caută utilizator
+  adminOverview.status: Stare
+  adminOverview.registered_at: Înregistrat la
+  adminOverview.action: Acțiune
+  adminOverview.active: Activ
+  adminOverview.suspended: Suspendat
+  adminOverview.edit_role: Editează rolul
+  adminOverview.edit_role_for: Editează rolul lui {{username}}
+  adminOverview.reactivate_access: Restabilește accesul
+  adminOverview.suspend_access: Suspendă accesul
+  adminOverview.reactivate_user_access: Restabilește accesul pentru {{username}}
+  adminOverview.suspend_user_access: Suspendă {{username}}
+  adminOverview.delete_user: Șterge utilizatorul
+  adminOverview.delete_user_aria: Șterge utilizatorul {{username}}
+  adminOverview.your_account: Contul tău
+  adminOverview.no_search_results: Nu există utilizatori care să corespundă căutării.
+  adminOverview.edit_user: Editează utilizatorul
+  adminOverview.edit_user_description: Actualizează rolul și nivelul de acces pentru acest cont.
+  adminOverview.save_changes: Salvează modificările
+  adminOverview.delete_user_confirm: Ștergi utilizatorul?
+  adminOverview.delete_user_description: Contul va fi șters definitiv. Acțiunea nu poate fi anulată.
+  adminOverview.suspend_user_description: Utilizatorul nu se va mai putea autentifica, iar sesiunile existente vor fi revocate.
+  adminOverview.reactivate_user_description: Utilizatorul își va putea accesa din nou contul.
+  adminOverview.delete_permanently: Șterge definitiv
+  adminOverview.suspend_user: Suspendă utilizatorul
+  adminOverview.sessions_title: Sesiuni active
+  adminOverview.sessions_description: Vezi și închide sesiunile în care acest utilizator este autentificat.
+  adminOverview.sessions_load_failed: Nu s-au putut încărca sesiunile utilizatorului.
+  adminOverview.revoke_all_sessions: Deconectează toate
+  adminOverview.revoke_session: Deconectează
+  adminOverview.no_sessions: Utilizatorul nu are sesiuni active.
+  adminOverview.revoke_session_title: Închizi această sesiune?
+  adminOverview.revoke_session_description: Acest dispozitiv va fi deconectat imediat.
+  adminOverview.revoke_all_sessions_title: Închizi toate sesiunile?
+  adminOverview.revoke_all_sessions_description: "{{username}} va fi deconectat de pe toate dispozitivele."
+  adminOverview.session_revoked: Sesiunea a fost închisă.
+  adminOverview.all_sessions_revoked: Toate sesiunile au fost închise.
+  adminOverview.oauth_apps_title: Aplicații OAuth conectate
+  adminOverview.oauth_apps_description: Vezi, suspendă sau revocă aplicațiile autorizate de acest utilizator.
+  adminOverview.oauth_apps_load_failed: Nu s-au putut încărca aplicațiile OAuth ale utilizatorului.
+  adminOverview.no_oauth_apps: Utilizatorul nu are aplicații OAuth conectate.
+  adminOverview.oauth_app_active_status: Activă
+  adminOverview.oauth_app_suspended_status: Suspendată
+  adminOverview.oauth_app_suspend: Suspendă accesul
+  adminOverview.oauth_app_resume: Restabilește accesul
+  adminOverview.oauth_app_revoke: Revocă accesul
+  adminOverview.oauth_app_suspend_title: Suspenzi accesul aplicației?
+  adminOverview.oauth_app_suspend_description: "{{app}} nu va putea autoriza utilizatorul {{username}} până la restabilirea accesului."
+  adminOverview.oauth_app_suspend_reason: Motivul suspendării
+  adminOverview.oauth_app_resume_title: Restabilești accesul aplicației?
+  adminOverview.oauth_app_resume_description: Permite din nou aplicației {{app}} să autorizeze utilizatorul {{username}}.
+  adminOverview.oauth_app_revoke_title: Revoci accesul aplicației?
+  adminOverview.oauth_app_revoke_description: Revocă toate tokenurile și autorizările în așteptare pentru aplicația {{app}} din contul lui {{username}}.
+  adminOverview.oauth_app_suspended: Accesul aplicației a fost suspendat.
+  adminOverview.oauth_app_resumed: Accesul aplicației a fost restabilit.
+  adminOverview.oauth_app_revoked: Accesul aplicației a fost revocat.
+  adminOverview.resource_action_failed: Acțiunea solicitată nu a putut fi finalizată.
+  adminLogs.load_failed: Nu s-a putut încărca jurnalul.
+  adminLogs.title: Jurnal de activitate
+  adminLogs.description: Autentificări, modificări de conturi și schimbări de configurare făcute de administratori.
+  adminLogs.search: Caută actor, obiect, eveniment sau detalii
+  adminLogs.source: Sursă
+  adminLogs.all_sources: Toate sursele
+  adminLogs.source_admin: Audit administrativ
+  adminLogs.source_provider: Activitate utilizatori
+  adminLogs.all_events: Toate evenimentele
+  adminLogs.from_date: De la data
+  adminLogs.to_date: Până la data
+  adminLogs.apply_filters: Aplică filtrele
+  adminLogs.clear_filters: Șterge
+  adminLogs.export: Exportă CSV
+  adminLogs.exporting: Se pregătește exportul...
+  adminLogs.export_failed: Jurnalul nu a putut fi exportat.
+  adminLogs.export_too_large: Exportul depășește 10.000 de evenimente. Restrânge intervalul sau filtrele.
+  adminLogs.invalid_filters: Filtrele jurnalului sau setările de paginare nu sunt valide.
+  adminLogs.actor: Actor
+  adminLogs.target: Obiect
+  adminLogs.event: Eveniment
+  adminLogs.details: Detalii
+  adminLogs.timestamp: Data și ora
+  adminLogs.empty_title: Nu există evenimente
+  adminLogs.empty_description: Evenimentele noi vor apărea aici.
+  adminLogs.user_id: Utilizator #{{id}}
+  adminLogs.system: Sistem
+  adminLogs.rows_per_page: "Rânduri pe pagină:"
+  adminLogs.displayed_rows: "{{from}}–{{to}} din {{count}}"
+  adminLogs.more: mai mult de {{to}}
+  adminLogs.target.user: Utilizator
+  adminLogs.target.provider: Provider
+  adminLogs.target.settings: Setări
+  adminLogs.target.app: Aplicație
+  adminLogs.target.oauth_app: Aplicație OAuth
+  adminLogs.event.login: Autentificare
+  adminLogs.event.account_linked: Cont conectat
+  adminLogs.event.permissions_granted: Permisiuni acordate
+  adminLogs.event.user.role_changed: Rol actualizat
+  adminLogs.event.user.suspended: Utilizator suspendat
+  adminLogs.event.user.reactivated: Utilizator reactivat
+  adminLogs.event.user.deleted: Utilizator șters
+  adminLogs.event.user.session.revoked: Sesiune de utilizator revocată
+  adminLogs.event.user.sessions.revoked: Sesiuni de utilizator revocate
+  adminLogs.event.user.oauth_app.suspended: Accesul utilizatorului la aplicația OAuth suspendat
+  adminLogs.event.user.oauth_app.reactivated: Accesul utilizatorului la aplicația OAuth restabilit
+  adminLogs.event.user.oauth_app.revoked: Accesul utilizatorului la aplicația OAuth revocat
+  adminLogs.event.provider.updated: Provider configurat
+  adminLogs.event.auth_settings.updated: Setări de autentificare actualizate
+  adminLogs.event.webhooks.updated: Setări webhook actualizate
+  adminLogs.event.app.created: Aplicație creată
+  adminLogs.event.app.updated: Aplicație actualizată
+  adminLogs.event.app.secret_rotated: Secretul aplicației regenerat
+  adminLogs.event.app.deleted: Aplicație ștearsă
+  adminLegacy.load_failed: Nu s-au putut încărca utilizatorii.
+  adminLegacy.role_update_failed: Eroare la actualizarea rolului.
+  adminLegacy.title: Administrare utilizatori
+  adminLegacy.role_hierarchy: "Roluri: super_admin > admin > user"
+  adminLegacy.current_role: Rol curent
+  adminLegacy.change_role: Schimbă rolul
+  adminLegacy.none: Niciunul
+  adminLegacy.role_help: Super adminii au toate permisiunile. Adminii au permisiuni limitate. Modificările se aplică imediat în listă.
+  common.confirm: Confirmă
+  adminApps.load_failed: Nu s-au putut încărca aplicațiile.
+  adminApps.stats_failed: Statisticile nu au putut fi încărcate.
+  adminApps.copy_failed: Nu s-a putut copia valoarea în clipboard.
+  adminApps.avatar_invalid: Imaginea trebuie să fie PNG, JPEG, WebP sau GIF și să nu depășească 128 KB.
+  adminApps.avatar_read_failed: Fișierul imagine nu a putut fi citit.
+  adminApps.updated: Aplicația a fost actualizată.
+  adminApps.deleted: Aplicația a fost ștearsă.
+  adminApps.save_failed: Aplicația nu a putut fi salvată.
+  adminApps.action_failed: Acțiunea nu a putut fi finalizată.
+  adminApps.copied: "{{label}} a fost copiat."
+  adminApps.all_apps: Toate aplicațiile
+  adminApps.active: Activă
+  adminApps.disabled: Dezactivată
+  adminApps.general: General
+  adminApps.users: Utilizatori
+  adminApps.security: Securitate
+  adminApps.general_description: Informații și identitatea aplicației.
+  adminApps.edit_app: Editează aplicația
+  adminApps.created_on: "Creată {{date}}"
+  adminApps.app_id: App ID
+  adminApps.copy: Copiază
+  adminApps.oauth_description: Configurează URL-urile folosite pentru autorizare.
+  adminApps.callback: Callback HeyAuth
+  adminApps.allowed_redirects: URL-uri de redirecționare permise
+  adminApps.callback_help: Adaugă acest URL în setările OAuth ale aplicației tale.
+  adminApps.redirects_help: Aceste adrese pot primi răspunsul OAuth după autorizare.
+  adminApps.edit_oauth: Editează configurarea OAuth2
+  adminApps.connected_users: Utilizatori conectați
+  adminApps.connected_users_description: Conturile care au autorizat aplicația și au primit un token OAuth.
+  adminApps.tokens_issued: Tokenuri emise
+  adminApps.tokens_active: Tokenuri active
+  adminApps.first_connected: Prima conectare
+  adminApps.last_connected: Ultima conectare
+  adminApps.no_connected_users: Niciun utilizator nu a autorizat încă această aplicație.
+  adminApps.security_description: Gestionează secretul și starea accesului aplicației.
+  adminApps.secret_id: Secret
+  adminApps.secret_not_revealed: Secretul este stocat securizat și nu poate fi afișat din nou.
+  adminApps.rotate_secret: Regenerează secretul
+  adminApps.delete_app: Șterge aplicația
+  adminApps.delete_description: Aplicația nu va mai putea folosi HeyAuth OAuth.
+  adminApps.section_missing: Secțiunea nu există.
+  adminApps.not_found: Aplicația nu a fost găsită
+  adminApps.back_to_apps: Înapoi la aplicații
+  adminApps.title: Aplicații OAuth
+  adminApps.description: Înregistrează aplicațiile care vor integra HeyAuth.
+  adminApps.new_app: Aplicație nouă
+  adminApps.copy_callback: Copiază callback-ul HeyAuth
+  adminApps.intermediate_callback: Callback intermediar HeyAuth
+  adminApps.intermediate_callback_description: HeyAuth folosește acest callback intermediar și redirecționează rezultatul către unul dintre URL-urile de callback permise ale aplicației.
+  adminApps.empty_title: Nicio aplicație înregistrată
+  adminApps.empty_description: Creează o aplicație pentru a genera un App ID și un secret dedicat.
+  adminApps.configure: Configurează
+  adminApps.rotate_secret_for: Generează un secret nou pentru {{app}}
+  adminApps.delete_app_aria: Șterge {{app}}
+  adminApps.app_name: Numele aplicației
+  adminApps.redirects_editor_help: "Adaugă câte un URL pe rând, de exemplu https://app.example/heyauth/callback. HTTPS este obligatoriu, cu excepția localhost."
+  adminApps.application: Aplicație
+  adminApps.avatar_optional: URL avatar (opțional)
+  adminApps.upload_avatar: Încarcă avatar (max. 128 KB)
+  adminApps.app_active: Aplicație activă
+  adminApps.app_disabled: Aplicație dezactivată
+  adminApps.app_id_help: App ID-ul este public și nu se schimbă.
+  adminApps.secret_notice: Secretul aplicației este afișat o singură dată la creare sau regenerare. HeyAuth păstrează doar amprenta criptografică a secretului.
+  adminApps.save: Salvează
+  adminApps.create_app: Creează aplicația
+  adminApps.save_secret_title: Salvează secretul aplicației
+  adminApps.save_secret_warning: Secretul nu va mai putea fi afișat după închiderea acestei ferestre. Copiază-l și păstrează-l într-un loc sigur.
+  adminApps.secret_saved: Am salvat secretul
+  adminApps.delete_confirm: Ștergi aplicația?
+  adminApps.rotate_confirm: Generezi alt secret?
+  adminApps.delete_confirm_description: '"{{app}}" va fi eliminată.'
+  adminApps.rotate_confirm_description: Secretul actual pentru "{{app}}" va deveni invalid.
+  adminApps.redirect_count_one: "{{count}} URL de redirecționare permis"
+  adminApps.redirect_count_many: "{{count}} URL-uri de redirecționare permise"
+  oauthScopes.profile_read.name: Profil HeyAuth
+  oauthScopes.profile_read.description: Acces la identificatorul și numele contului tău HeyAuth.
+  oauthScopes.email_read.name: Adresă de email
+  oauthScopes.email_read.description: Acces la adresa de email asociată contului tău.
+  oauthScopes.providers_read.name: Provideri conectați
+  oauthScopes.providers_read.description: Acces la lista providerilor conectați la contul tău.
+  providerScopes.google.gmail_readonly.name: "Gmail: citire"
+  providerScopes.google.gmail_readonly.description: Permite aplicațiilor HeyAuth să citească mesajele Gmail.
+  providerScopes.google.gmail_send.name: "Gmail: trimitere"
+  providerScopes.google.gmail_send.description: Permite aplicațiilor HeyAuth să trimită mesaje Gmail.
+  providerScopes.google.drive_file.name: "Google Drive: fișiere selectate"
+  providerScopes.google.drive_file.description: Acces la fișierele create sau selectate explicit de aplicație.
+  providerScopes.google.drive_readonly.name: "Google Drive: citire"
+  providerScopes.google.drive_readonly.description: Permite citirea fișierelor din Google Drive.
+  providerScopes.google.calendar_readonly.name: "Google Calendar: citire"
+  providerScopes.google.calendar_readonly.description: Permite citirea calendarelor și evenimentelor.
+  providerScopes.google.contacts_readonly.name: "Google Contacts: citire"
+  providerScopes.google.contacts_readonly.description: Permite citirea contactelor Google.
+  providerScopes.github.public_repo.name: Repository-uri publice
+  providerScopes.github.public_repo.description: Permite acces la repository-uri publice și modificarea acestora.
+  providerScopes.github.repo.name: Toate repository-urile
+  providerScopes.github.repo.description: Permite acces complet la repository-uri publice și private.
+  providerScopes.github.read_org.name: Organizații
+  providerScopes.github.read_org.description: Permite citirea apartenenței la organizații.
+  providerScopes.github.notifications.name: Notificări
+  providerScopes.github.notifications.description: Permite citirea și gestionarea notificărilor GitHub.
+  providerScopes.github.gist.name: Gists
+  providerScopes.github.gist.description: Permite citirea și crearea de gists.
+  providerScopes.discord.guilds.name: Servere Discord
+  providerScopes.discord.guilds.description: Permite citirea listei serverelor Discord din care faci parte.
+  common.got_it: Am înțeles
+  providerAdmin.title: Furnizori de identitate
+  providerAdmin.description: Configurează metodele externe de autentificare disponibile utilizatorilor.
+  providerAdmin.description.github: Autentificare și conectare conturi GitHub.
+  providerAdmin.description.google: Autentificare și conectare conturi Google.
+  providerAdmin.description.discord: Autentificare și conectare conturi Discord.
+  providerAdmin.description.twitch: Autentificare cu profilul tău Twitch.
+  providerAdmin.description.reddit: Autentificare și conectare cont Reddit.
+  providerAdmin.description.facebook: Autentificare cu un cont Facebook.
+  providerAdmin.description.twitter: Autentificare și conectare cont Twitter / X.
+  providerAdmin.guides_tooltip: Ghiduri de configurare GitHub, Google și Discord
+  providerAdmin.open_guides: Deschide ghidurile OAuth
+  providerAdmin.load_failed: Nu s-au putut încărca setările providerilor.
+  providerAdmin.google_load_failed: Nu s-au putut încărca setările Google.
+  providerAdmin.discord_load_failed: Nu s-au putut încărca setările Discord.
+  providerAdmin.auth_settings_load_failed: Nu s-au putut încărca setările de autentificare.
+  providerAdmin.github_save_failed: Nu s-au putut salva setările GitHub.
+  providerAdmin.auth_settings_save_failed: Nu s-au putut salva setările de autentificare.
+  providerAdmin.google_saved: Setările Google au fost salvate.
+  providerAdmin.discord_saved: Setările Discord au fost salvate.
+  providerAdmin.github_saved: Setările GitHub au fost salvate.
+  providerAdmin.auth_settings_saved: Politicile de autentificare au fost salvate.
+  providerAdmin.save_failed: Nu s-au putut salva setările {{provider}}.
+  providerAdmin.open_settings: Deschide setările {{provider}}
+  providerAdmin.loading: Se încarcă
+  providerAdmin.active: Activ
+  providerAdmin.disabled: Dezactivat
+  providerAdmin.not_configured: Neconfigurat
+  providerAdmin.coming_soon: În curând
+  providerAdmin.open_settings_label: Deschide configurarea
+  providerAdmin.details: Detalii
+  providerAdmin.auth_policies: Politici de autentificare
+  providerAdmin.auth_policies_description: Controlează autentificarea locală și crearea de conturi pe platformă.
+  providerAdmin.email_login: Autentificare cu email și parolă
+  providerAdmin.email_login_help: Oprită, autentificarea externă prin provideri activați rămâne disponibilă.
+  providerAdmin.registration: Înregistrare conturi noi
+  providerAdmin.registration_help: Oprită, utilizatorii noi nu se pot înregistra nici prin provideri externi.
+  providerAdmin.save_policies: Salvează politicile
+  providerAdmin.configuration_title: Configurare {{provider}}
+  providerAdmin.redirect_uri: Redirect URI
+  providerAdmin.client_id: Client ID
+  providerAdmin.client_secret: Client Secret
+  providerAdmin.secret_kept_placeholder: Secret păstrat; completează doar pentru schimbare
+  providerAdmin.secret_kept_help: Secretul existent nu este afișat. Lasă necompletat pentru a-l păstra.
+  providerAdmin.secret_encrypted_help: Secretul este criptat înainte să fie salvat.
+  providerAdmin.secret_not_returned: Secretul nu este returnat în interfață după salvare.
+  providerAdmin.server_id_optional: Server ID (opțional)
+  providerAdmin.server_id_help: Adăugarea automată este dezactivată când Server ID-ul este gol.
+  providerAdmin.discord_bot_token: Discord Bot Token
+  providerAdmin.bot_token_kept_placeholder: Bot Token păstrat; completează doar pentru schimbare
+  providerAdmin.bot_token_kept_help: Tokenul existent este criptat și nu este afișat. Lasă necompletat pentru a-l păstra.
+  providerAdmin.bot_token_required_help: Necesar împreună cu Server ID-ul. Tokenul este criptat la salvare.
+  providerAdmin.discord_auto_join_info: Botul aplicației trebuie să fie deja în server. La login, HeyAuth cere permisiunea Discord guilds.join și îl folosește pentru a adăuga utilizatorul.
+  providerAdmin.enable_provider: Activează {{provider}}
+  providerAdmin.enable_provider_help: Permite autentificarea și conectarea conturilor {{provider}} pentru utilizatori.
+  providerAdmin.save_settings: Salvează setările
+  providerAdmin.google_setup_info: Creează un OAuth Client ID de tip Web application în Google Cloud Console și adaugă Redirect URI-ul afișat aici.
+  providerAdmin.discord_setup_info: Creează o aplicație în Discord Developer Portal și adaugă Redirect URI-ul afișat aici în OAuth2 → General. Auto-join-ul pe server este opțional.
+  webhooks.title: Webhook-uri pentru evenimente
+  webhooks.description: Trimite evenimentele selectate din HeyAuth către un canal Discord sau un endpoint JSON HTTPS.
+  webhooks.configuration: Destinație și livrare
+  webhooks.destination_configured: Destinația criptată este configurată.
+  webhooks.destination_not_configured: Nu a fost salvată nicio destinație.
+  webhooks.enabled: Activează livrarea webhook-urilor
+  webhooks.destination_type: Tipul destinației
+  webhooks.discord: Discord Incoming Webhook
+  webhooks.discord_embed: Formatează mesajele Discord ca embed-uri
+  webhooks.json: HTTP JSON
+  webhooks.discord_url: URL webhook Discord
+  webhooks.json_url: URL endpoint HTTPS
+  webhooks.destination_saved_hint: Lasă necompletat pentru a păstra URL-ul criptat deja salvat.
+  webhooks.destination_required_hint: Introdu URL-ul destinației. Sunt permise doar endpoint-uri HTTPS publice.
+  webhooks.signing_secret: Secret pentru semnătura HMAC
+  webhooks.secret_saved_hint: Secret salvat; lasă necompletat pentru a-l păstra
+  webhooks.secret_required_hint: Introdu un secret de cel puțin 32 de caractere
+  webhooks.signing_secret_help: Cererile includ antetul HMAC SHA-256 X-HeyAuth-Signature-256.
+  webhooks.events: Evenimente de trimis
+  webhooks.event.user_created: Utilizator creat
+  webhooks.event.user_login: Utilizator autentificat
+  webhooks.event.account_linked: Cont conectat
+  webhooks.event.permissions_granted: Permisiuni acordate
+  webhooks.event.authorization_revoked: Autorizare revocată
+  webhooks.event_description.user_created: A fost creat un cont local sau printr-un provider.
+  webhooks.event_description.user_login: Un utilizator s-a autentificat cu email sau printr-un provider extern.
+  webhooks.event_description.account_linked: O identitate externă a fost conectată la un cont.
+  webhooks.event_description.permissions_granted: Au fost aprobate permisiuni pentru un provider sau o aplicație OAuth.
+  webhooks.event_description.authorization_revoked: Accesul unei aplicații OAuth a fost revocat.
+  webhooks.timeout: Timeout cerere (ms)
+  webhooks.timeout_help: Între 1.000 și 30.000 milisecunde.
+  webhooks.max_retries: Număr maxim de reîncercări
+  webhooks.retry_help: Reîncercările folosesc backoff exponențial; alege 0–8 reîncercări.
+  webhooks.saving: Se salvează...
+  webhooks.save: Salvează configurarea
+  webhooks.testing: Se trimite...
+  webhooks.send_test: Trimite test
+  webhooks.delivery_history: Istoricul livrărilor
+  webhooks.history_description: Livrări recente, încercări și coduri de eroare sigure. Secretele și payload-urile nu sunt afișate.
+  webhooks.no_deliveries: Nu există încă livrări.
+  webhooks.event_column: Eveniment
+  webhooks.status_column: Stare
+  webhooks.attempts_column: Încercări
+  webhooks.last_attempt_column: Ultima încercare
+  webhooks.error_column: Ultima eroare
+  webhooks.test_event: Livrare de test
+  webhooks.status.pending: În așteptare
+  webhooks.status.delivering: În curs de livrare
+  webhooks.status.delivered: Livrat
+  webhooks.status.failed: Eșuat
+  webhooks.load_failed: Setările webhook și istoricul nu au putut fi încărcate.
+  webhooks.history_failed: Istoricul livrărilor nu a putut fi actualizat.
+  webhooks.save_failed: Setările webhook nu au putut fi salvate.
+  webhooks.saved: Setările webhook au fost salvate.
+  webhooks.test_failed: Livrarea de test a eșuat. Verifică destinația și istoricul.
+  webhooks.test_succeeded: Livrarea de test a reușit.
+  webhooks.invalid_settings: Verifică evenimentele, timeout-ul și setările de reîncercare.
+  webhooks.invalid_destination: Introdu o destinație HTTPS validă. URL-urile Discord trebuie să fie webhook-uri Incoming Discord.
+  webhooks.destination_required: URL-ul destinației este necesar.
+  webhooks.destination_blocked: Destinația indică spre o rețea privată sau rezervată și a fost blocată.
+  webhooks.destination_unavailable: Interogarea DNS a destinației a eșuat.
+  webhooks.destination_timeout: Interogarea DNS a destinației a expirat.
+  webhooks.encryption_unavailable: Criptarea secretelor nu este disponibilă. Configurează mai întâi cheia de criptare a serverului.
+  webhooks.invalid_signing_secret: Secretul HMAC trebuie să aibă între 32 și 512 caractere.
+  webhooks.signing_secret_required: Pentru webhook JSON este necesar un secret de semnare HMAC.
+  webhooks.not_configured: Salvează o destinație înainte de a trimite un test.
+  webhooks.delivery_timeout: Livrarea a expirat.
+  webhooks.delivery_error: Livrarea a eșuat.
+  providerAdmin.google_redirect_help: URI-ul trebuie să corespundă exact cu cel configurat în Google Cloud.
+  providerAdmin.discord_redirect_help: Adaugă acest URI în lista Redirects a aplicației Discord.
+  providerAdmin.github_setup_info: Redirect URI-ul platformei trebuie copiat exact în setările OAuth App de pe GitHub.
+  providerAdmin.github_redirect_help: Adaugă această adresă în câmpul Authorization callback URL din GitHub.
+  providerAdmin.not_available_yet: Configurarea acestui provider nu este încă disponibilă.
+  providerAdmin.configure_github_instead: Între timp, poți configura autentificarea GitHub din lista de provideri.
+  providerAdmin.guide_title: Ghid de configurare OAuth pentru {{provider}}
+  providerAdmin.configure_provider: Configurează {{provider}}
+  providerAdmin.guide.activate.title: Activează providerul
+  providerAdmin.guide.activate.github: Salvează setările și activează providerul pentru a-l face disponibil utilizatorilor.
+  providerAdmin.guide.activate.discord: Salvează setările și activează Discord pentru autentificare și conectarea conturilor.
+  providerAdmin.guide.configure_activate.title: Configurează și activează
+  providerAdmin.guide.github.1.title: Creează o aplicație OAuth pe GitHub
+  providerAdmin.guide.github.1.body: În GitHub, deschide Settings → Developer settings → OAuth Apps și selectează New OAuth App.
+  providerAdmin.guide.github.2.title: Adaugă URL-urile platformei
+  providerAdmin.guide.github.2.body: Completează Homepage URL cu adresa publică a platformei, apoi copiază Redirect URI afișat în HeyAuth în câmpul Authorization callback URL.
+  providerAdmin.guide.github.3.title: Introdu datele aplicației
+  providerAdmin.guide.github.3.body: Copiază Client ID și Client Secret din GitHub în configurarea providerului. Secretul este criptat înainte de a fi salvat.
+  providerAdmin.guide.google.1.title: Deschide Google Cloud Console
+  providerAdmin.guide.google.1.body: Selectează sau creează un proiect, apoi configurează Google Auth Platform și ecranul de consimțământ OAuth.
+  providerAdmin.guide.google.2.title: Creează un OAuth Client ID
+  providerAdmin.guide.google.2.body: Din APIs & Services → Credentials, creează un OAuth Client ID de tip Web application.
+  providerAdmin.guide.google.3.title: Adaugă Redirect URI-ul HeyAuth
+  providerAdmin.guide.google.3.body: Copiază URI-ul afișat în configurarea Google din HeyAuth în Authorized redirect URIs pentru clientul OAuth.
+  providerAdmin.guide.google.4.body: Introdu Client ID și Client Secret în HeyAuth. Secretul este criptat la salvare; activează providerul pentru a permite autentificarea și conectarea conturilor.
+  providerAdmin.guide.discord.1.title: Creează o aplicație în Discord Developer Portal
+  providerAdmin.guide.discord.1.body: Deschide Applications și creează sau selectează aplicația Discord pe care o vei folosi pentru HeyAuth.
+  providerAdmin.guide.discord.2.title: Configurează OAuth2 Redirects
+  providerAdmin.guide.discord.2.body: În OAuth2 → General, adaugă Redirect URI-ul afișat în HeyAuth. URI-ul trebuie să corespundă exact.
+  providerAdmin.guide.discord.3.title: Copiază datele OAuth2
+  providerAdmin.guide.discord.3.body: Copiază Client ID și Client Secret din aplicația Discord în HeyAuth. Secretul este criptat înainte de salvare.
+  providerAdmin.guide.discord.4.title: Configurează auto-join-ul opțional pe server
+  providerAdmin.guide.discord.4.body: Pentru a adăuga utilizatorii pe un server la autentificare, introdu Server ID-ul și un Bot Token. Botul trebuie să fie deja în server; dacă Server ID-ul este gol, auto-join-ul este dezactivat.
